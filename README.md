@@ -123,3 +123,4 @@ Mach4 loads plain-text g-code with common extensions such as .tap, .nc, .ngc, an
 Mach4 is a product of Newfangled Solutions. Windows is a trademark of Microsoft Corporation. Motion controller plugins are supplied by their respective hardware vendors. Feature availability depends on the installed plugin and machine profile.
 
 <!-- m:6b396e5513 -->
+
